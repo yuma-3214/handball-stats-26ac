@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T02:04:12+05:00",
+  "generated_at": "2026-12-01T01:19:26+05:00",
   "tournament_name": "21st Asian Women's Handball Championship (2026)",
   "default_team": "Japan",
   "pdf_source": "26AC_Official-Stats",
   "summary": {
-    "total_pdfs": 20,
-    "parsed_matches": 20,
-    "ok_matches": 20,
+    "total_pdfs": 23,
+    "parsed_matches": 23,
+    "ok_matches": 23,
     "warning_matches": 0,
     "error_matches": 0,
     "teams": [
@@ -37738,6 +37738,5670 @@
           }
         ],
         "notes": []
+      }
+    },
+    {
+      "match_id": "261130_China-Uzbekistan",
+      "filename": "261130_China-Uzbekistan.pdf",
+      "file_mtime": 1796069497.224,
+      "meta": {
+        "tournament": "21st Asian Women's Handball Championship (2026)",
+        "round": "Final Round, Quarterfinals",
+        "date": "2026-11-30",
+        "date_display": "30.11.2026",
+        "time": "11:00",
+        "attendance": "100",
+        "venue": "Dostyk Sports Complex (Almaty)",
+        "referees": "Omar Al Shehi / Khamis Al Wahibi",
+        "team_a": "China",
+        "team_b": "Uzbekistan",
+        "score_a": 38,
+        "score_b": 20,
+        "half_score_1": "15 - 9",
+        "half_score_2": "23 - 11",
+        "half1_a": 15,
+        "half1_b": 9,
+        "half2_a": 23,
+        "half2_b": 11
+      },
+      "teams": {
+        "a": {
+          "slot": "a",
+          "team": "China",
+          "opponent": "Uzbekistan",
+          "coach": "Yongli Zheng",
+          "score": 38,
+          "opponent_score": 20,
+          "players": [
+            {
+              "jersey": "1",
+              "name": "LU Chang",
+              "team": "China",
+              "opponent": "Uzbekistan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": -3.5
+            },
+            {
+              "jersey": "3",
+              "name": "PAN Fengying",
+              "team": "China",
+              "opponent": "Uzbekistan",
+              "tot": {
+                "g": 1,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 1.0
+            },
+            {
+              "jersey": "9",
+              "name": "ZHANG Shuoyan",
+              "team": "China",
+              "opponent": "Uzbekistan",
+              "tot": {
+                "g": 4,
+                "a": 5
+              },
+              "areas": {
+                "9m": {
+                  "g": 3,
+                  "a": 3
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 2
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 1,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": 3.0
+            },
+            {
+              "jersey": "10",
+              "name": "SHI Zihan",
+              "team": "China",
+              "opponent": "Uzbekistan",
+              "tot": {
+                "g": 0,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": -1.25
+            },
+            {
+              "jersey": "11",
+              "name": "LIU Chan",
+              "team": "China",
+              "opponent": "Uzbekistan",
+              "tot": {
+                "g": 5,
+                "a": 6
+              },
+              "areas": {
+                "9m": {
+                  "g": 4,
+                  "a": 4
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 1,
+              "st": 1,
+              "2m": 0,
+              "val": 4.0
+            },
+            {
+              "jersey": "17",
+              "name": "ZHU Haiyun",
+              "team": "China",
+              "opponent": "Uzbekistan",
+              "tot": {
+                "g": 2,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 2,
+                  "a": 2
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 3,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": 5.5
+            },
+            {
+              "jersey": "20",
+              "name": "HOU Changqing",
+              "team": "China",
+              "opponent": "Uzbekistan",
+              "tot": {
+                "g": 7,
+                "a": 9
+              },
+              "areas": {
+                "9m": {
+                  "g": 4,
+                  "a": 4
+                },
+                "6m": {
+                  "g": 2,
+                  "a": 2
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 3
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 1,
+              "e7": 0,
+              "tr": 1,
+              "st": 1,
+              "2m": 0,
+              "val": 5.25
+            },
+            {
+              "jersey": "21",
+              "name": "ZHANG Pingping",
+              "team": "China",
+              "opponent": "Uzbekistan",
+              "tot": {
+                "g": 3,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 2,
+                  "a": 2
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 1,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 1,
+              "val": 1.75
+            },
+            {
+              "jersey": "23",
+              "name": "ZHANG Jingwen",
+              "team": "China",
+              "opponent": "Uzbekistan",
+              "tot": {
+                "g": 2,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 2,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 3.0
+            },
+            {
+              "jersey": "24",
+              "name": "QU Wenna",
+              "team": "China",
+              "opponent": "Uzbekistan",
+              "tot": {
+                "g": 2,
+                "a": 2
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 1,
+                  "a": 1
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 1,
+              "val": -1.75
+            },
+            {
+              "jersey": "25",
+              "name": "HU Yunuo",
+              "team": "China",
+              "opponent": "Uzbekistan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": 6.75
+            },
+            {
+              "jersey": "27",
+              "name": "JIAO Ya",
+              "team": "China",
+              "opponent": "Uzbekistan",
+              "tot": {
+                "g": 3,
+                "a": 4
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 2,
+                  "a": 2
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 1,
+                  "a": 2
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 1,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 2.5
+            },
+            {
+              "jersey": "28",
+              "name": "LIU Xuedan",
+              "team": "China",
+              "opponent": "Uzbekistan",
+              "tot": {
+                "g": 4,
+                "a": 5
+              },
+              "areas": {
+                "9m": {
+                  "g": 2,
+                  "a": 3
+                },
+                "6m": {
+                  "g": 2,
+                  "a": 2
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 1,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": 3.5
+            },
+            {
+              "jersey": "31",
+              "name": "ZHAO Xinyao",
+              "team": "China",
+              "opponent": "Uzbekistan",
+              "tot": {
+                "g": 1,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.25
+            },
+            {
+              "jersey": "51",
+              "name": "WANG Yujia",
+              "team": "China",
+              "opponent": "Uzbekistan",
+              "tot": {
+                "g": 2,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 1,
+              "tr": 0,
+              "st": 1,
+              "2m": 1,
+              "val": 1.5
+            },
+            {
+              "jersey": "53",
+              "name": "LIU Yuting",
+              "team": "China",
+              "opponent": "Uzbekistan",
+              "tot": {
+                "g": 2,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 1
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": 0.25
+            }
+          ],
+          "bench": {
+            "as": 0,
+            "e7": 0,
+            "tr": 0,
+            "st": 0,
+            "2m": 0
+          },
+          "player_total": {
+            "tot": {
+              "g": 38,
+              "a": 49
+            },
+            "areas": {
+              "9m": {
+                "g": 17,
+                "a": 21
+              },
+              "6m": {
+                "g": 12,
+                "a": 15
+              },
+              "Wng": {
+                "g": 0,
+                "a": 1
+              },
+              "7m": {
+                "g": 2,
+                "a": 3
+              },
+              "FB": {
+                "g": 6,
+                "a": 8
+              },
+              "Brk": {
+                "g": 1,
+                "a": 1
+              }
+            },
+            "as": 8,
+            "e7": 3,
+            "tr": 6,
+            "st": 5,
+            "2m": 3
+          },
+          "goalkeepers": [
+            {
+              "jersey": "1",
+              "name": "LU Chang",
+              "team": "China",
+              "opponent": "Uzbekistan",
+              "tot": {
+                "s": 1,
+                "sh": 10
+              },
+              "areas": {
+                "9m": {
+                  "s": 0,
+                  "sh": 3
+                },
+                "6m": {
+                  "s": 1,
+                  "sh": 3
+                },
+                "Wng": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "7m": {
+                  "s": 0,
+                  "sh": 4
+                },
+                "FB": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 0
+                }
+              },
+              "val": -3.5
+            },
+            {
+              "jersey": "25",
+              "name": "HU Yunuo",
+              "team": "China",
+              "opponent": "Uzbekistan",
+              "tot": {
+                "s": 9,
+                "sh": 20
+              },
+              "areas": {
+                "9m": {
+                  "s": 9,
+                  "sh": 15
+                },
+                "6m": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "Wng": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "7m": {
+                  "s": 0,
+                  "sh": 3
+                },
+                "FB": {
+                  "s": 0,
+                  "sh": 2
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 0
+                }
+              },
+              "val": 6.75
+            }
+          ],
+          "gk_total": {
+            "tot": {
+              "s": 10,
+              "sh": 30
+            },
+            "areas": {
+              "9m": {
+                "s": 9,
+                "sh": 18
+              },
+              "6m": {
+                "s": 1,
+                "sh": 3
+              },
+              "Wng": {
+                "s": 0,
+                "sh": 0
+              },
+              "7m": {
+                "s": 0,
+                "sh": 7
+              },
+              "FB": {
+                "s": 0,
+                "sh": 2
+              },
+              "Brk": {
+                "s": 0,
+                "sh": 0
+              }
+            }
+          },
+          "gk_pdf_total": {
+            "tot": {
+              "s": 10,
+              "sh": 30
+            },
+            "areas": {
+              "9m": {
+                "s": 9,
+                "sh": 18
+              },
+              "6m": {
+                "s": 1,
+                "sh": 3
+              },
+              "Wng": {
+                "s": 0,
+                "sh": 0
+              },
+              "7m": {
+                "s": 0,
+                "sh": 7
+              },
+              "FB": {
+                "s": 0,
+                "sh": 2
+              },
+              "Brk": {
+                "s": 0,
+                "sh": 0
+              }
+            }
+          }
+        },
+        "b": {
+          "slot": "b",
+          "team": "Uzbekistan",
+          "opponent": "China",
+          "coach": "Zinaida Penkova",
+          "score": 20,
+          "opponent_score": 38,
+          "players": [
+            {
+              "jersey": "2",
+              "name": "PIRJANOVA Uljamal",
+              "team": "Uzbekistan",
+              "opponent": "China",
+              "tot": {
+                "g": 1,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 1.0
+            },
+            {
+              "jersey": "4",
+              "name": "MARIMBOEVA Zulaykho",
+              "team": "Uzbekistan",
+              "opponent": "China",
+              "tot": {
+                "g": 1,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.25
+            },
+            {
+              "jersey": "5",
+              "name": "KELDIYOROVA Shalola",
+              "team": "Uzbekistan",
+              "opponent": "China",
+              "tot": {
+                "g": 1,
+                "a": 5
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 5
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": 0.0
+            },
+            {
+              "jersey": "6",
+              "name": "SOLIEVA Maftuna",
+              "team": "Uzbekistan",
+              "opponent": "China",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            },
+            {
+              "jersey": "8",
+              "name": "MAJIDOVA Dildora",
+              "team": "Uzbekistan",
+              "opponent": "China",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 1,
+              "tr": 1,
+              "st": 1,
+              "2m": 0,
+              "val": 0.25
+            },
+            {
+              "jersey": "9",
+              "name": "RUZIEVA Rukhshona",
+              "team": "Uzbekistan",
+              "opponent": "China",
+              "tot": {
+                "g": 7,
+                "a": 7
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 7,
+                  "a": 7
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 2.75
+            },
+            {
+              "jersey": "10",
+              "name": "SULTANOVA Dilnoza",
+              "team": "Uzbekistan",
+              "opponent": "China",
+              "tot": {
+                "g": 1,
+                "a": 4
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 3
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 1,
+              "tr": 4,
+              "st": 0,
+              "2m": 0,
+              "val": -3.5
+            },
+            {
+              "jersey": "11",
+              "name": "ERKABOEVA Zuhra",
+              "team": "Uzbekistan",
+              "opponent": "China",
+              "tot": {
+                "g": 2,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 2,
+                  "a": 3
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": 2.0
+            },
+            {
+              "jersey": "12",
+              "name": "MAMIROVA Turoyim",
+              "team": "Uzbekistan",
+              "opponent": "China",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": 0.5
+            },
+            {
+              "jersey": "13",
+              "name": "BAYJANOVA Ilmira",
+              "team": "Uzbekistan",
+              "opponent": "China",
+              "tot": {
+                "g": 5,
+                "a": 7
+              },
+              "areas": {
+                "9m": {
+                  "g": 3,
+                  "a": 4
+                },
+                "6m": {
+                  "g": 2,
+                  "a": 3
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 1,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": 5.0
+            },
+            {
+              "jersey": "14",
+              "name": "SAFAROVA Khusniya",
+              "team": "Uzbekistan",
+              "opponent": "China",
+              "tot": {
+                "g": 0,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 3
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 1,
+              "st": 1,
+              "2m": 0,
+              "val": -1.5
+            },
+            {
+              "jersey": "15",
+              "name": "KHUDOYAROVA Anastasiya",
+              "team": "Uzbekistan",
+              "opponent": "China",
+              "tot": {
+                "g": 0,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 2
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 2,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 1.5
+            },
+            {
+              "jersey": "16",
+              "name": "YUSUFOVA Nilufar",
+              "team": "Uzbekistan",
+              "opponent": "China",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 2,
+              "2m": 0,
+              "val": -3.75
+            },
+            {
+              "jersey": "17",
+              "name": "BAHROMOVA Dilbarhon",
+              "team": "Uzbekistan",
+              "opponent": "China",
+              "tot": {
+                "g": 0,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": -1.5
+            },
+            {
+              "jersey": "19",
+              "name": "SAPARBAEVA Sarbinaz",
+              "team": "Uzbekistan",
+              "opponent": "China",
+              "tot": {
+                "g": 1,
+                "a": 2
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 2
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 2,
+              "tr": 2,
+              "st": 0,
+              "2m": 0,
+              "val": 0.5
+            },
+            {
+              "jersey": "21",
+              "name": "POPOVICH Anna",
+              "team": "Uzbekistan",
+              "opponent": "China",
+              "tot": {
+                "g": 1,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 1.0
+            }
+          ],
+          "bench": {
+            "as": 0,
+            "e7": 0,
+            "tr": 0,
+            "st": 0,
+            "2m": 0
+          },
+          "player_total": {
+            "tot": {
+              "g": 20,
+              "a": 38
+            },
+            "areas": {
+              "9m": {
+                "g": 9,
+                "a": 25
+              },
+              "6m": {
+                "g": 2,
+                "a": 4
+              },
+              "Wng": {
+                "g": 0,
+                "a": 0
+              },
+              "7m": {
+                "g": 7,
+                "a": 7
+              },
+              "FB": {
+                "g": 2,
+                "a": 2
+              },
+              "Brk": {
+                "g": 0,
+                "a": 0
+              }
+            },
+            "as": 0,
+            "e7": 7,
+            "tr": 11,
+            "st": 6,
+            "2m": 0
+          },
+          "goalkeepers": [
+            {
+              "jersey": "9",
+              "name": "RUZIEVA Rukhshona",
+              "team": "Uzbekistan",
+              "opponent": "China",
+              "tot": {
+                "s": 0,
+                "sh": 0
+              },
+              "areas": {
+                "9m": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "6m": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "Wng": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "7m": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "FB": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 0
+                }
+              },
+              "val": 2.75
+            },
+            {
+              "jersey": "12",
+              "name": "MAMIROVA Turoyim",
+              "team": "Uzbekistan",
+              "opponent": "China",
+              "tot": {
+                "s": 6,
+                "sh": 29
+              },
+              "areas": {
+                "9m": {
+                  "s": 2,
+                  "sh": 16
+                },
+                "6m": {
+                  "s": 3,
+                  "sh": 7
+                },
+                "Wng": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "7m": {
+                  "s": 0,
+                  "sh": 1
+                },
+                "FB": {
+                  "s": 1,
+                  "sh": 4
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 1
+                }
+              },
+              "val": 0.5
+            },
+            {
+              "jersey": "16",
+              "name": "YUSUFOVA Nilufar",
+              "team": "Uzbekistan",
+              "opponent": "China",
+              "tot": {
+                "s": 1,
+                "sh": 15
+              },
+              "areas": {
+                "9m": {
+                  "s": 1,
+                  "sh": 4
+                },
+                "6m": {
+                  "s": 0,
+                  "sh": 7
+                },
+                "Wng": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "7m": {
+                  "s": 0,
+                  "sh": 1
+                },
+                "FB": {
+                  "s": 0,
+                  "sh": 3
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 0
+                }
+              },
+              "val": -3.75
+            }
+          ],
+          "gk_total": {
+            "tot": {
+              "s": 7,
+              "sh": 44
+            },
+            "areas": {
+              "9m": {
+                "s": 3,
+                "sh": 20
+              },
+              "6m": {
+                "s": 3,
+                "sh": 14
+              },
+              "Wng": {
+                "s": 0,
+                "sh": 0
+              },
+              "7m": {
+                "s": 0,
+                "sh": 2
+              },
+              "FB": {
+                "s": 1,
+                "sh": 7
+              },
+              "Brk": {
+                "s": 0,
+                "sh": 1
+              }
+            }
+          },
+          "gk_pdf_total": {
+            "tot": {
+              "s": 7,
+              "sh": 44
+            },
+            "areas": {
+              "9m": {
+                "s": 3,
+                "sh": 20
+              },
+              "6m": {
+                "s": 3,
+                "sh": 14
+              },
+              "Wng": {
+                "s": 0,
+                "sh": 0
+              },
+              "7m": {
+                "s": 0,
+                "sh": 2
+              },
+              "FB": {
+                "s": 1,
+                "sh": 7
+              },
+              "Brk": {
+                "s": 0,
+                "sh": 1
+              }
+            }
+          }
+        }
+      },
+      "timeline": {
+        "status": "OK",
+        "message": "Parsed cleanly.",
+        "event_count": 58,
+        "final_a": 38,
+        "final_b": 20,
+        "buckets": [
+          {
+            "label": "0-5",
+            "a": 3,
+            "b": 1
+          },
+          {
+            "label": "5-10",
+            "a": 5,
+            "b": 2
+          },
+          {
+            "label": "10-15",
+            "a": 1,
+            "b": 2
+          },
+          {
+            "label": "15-20",
+            "a": 3,
+            "b": 1
+          },
+          {
+            "label": "20-25",
+            "a": 2,
+            "b": 0
+          },
+          {
+            "label": "25-30",
+            "a": 1,
+            "b": 3
+          },
+          {
+            "label": "30-35",
+            "a": 4,
+            "b": 1
+          },
+          {
+            "label": "35-40",
+            "a": 4,
+            "b": 2
+          },
+          {
+            "label": "40-45",
+            "a": 2,
+            "b": 2
+          },
+          {
+            "label": "45-50",
+            "a": 4,
+            "b": 2
+          },
+          {
+            "label": "50-55",
+            "a": 3,
+            "b": 2
+          },
+          {
+            "label": "55-60",
+            "a": 6,
+            "b": 2
+          }
+        ],
+        "unmatched": []
+      },
+      "validation": {
+        "status": "OK",
+        "error_count": 0,
+        "warning_count": 0,
+        "note_count": 1,
+        "checks": [
+          {
+            "id": 1,
+            "name": "Player/GK Sum vs TOTAL",
+            "status": "OK",
+            "details": "All players & GKs match PDF TOTAL",
+            "notes": []
+          },
+          {
+            "id": 2,
+            "name": "6-Area Sum vs Tot",
+            "status": "OK",
+            "details": "All 6-area sums verified",
+            "notes": []
+          },
+          {
+            "id": 3,
+            "name": "Team TOTAL Goals vs Match Score",
+            "status": "OK",
+            "details": "China 38 == 38, Uzbekistan 20 == 20",
+            "notes": []
+          },
+          {
+            "id": 4,
+            "name": "GK Conceded vs Opponent Score",
+            "status": "OK",
+            "details": "China GK 20==20, Uzbekistan GK 37==38 (1 empty-net note)",
+            "notes": [
+              "Uzbekistan GK conceded 37 (44-7) vs China score 38 (+1 empty-net / non-GK goal(s))"
+            ]
+          },
+          {
+            "id": 5,
+            "name": "Timeline Final Score vs Match Score",
+            "status": "OK",
+            "details": "Timeline 38-20 (58 goals) matches final score",
+            "notes": []
+          }
+        ],
+        "notes": [
+          "Uzbekistan GK conceded 37 (44-7) vs China score 38 (+1 empty-net / non-GK goal(s))"
+        ]
+      }
+    },
+    {
+      "match_id": "261130_Japan-India",
+      "filename": "261130_Japan-India.pdf",
+      "file_mtime": 1796069482.871,
+      "meta": {
+        "tournament": "21st Asian Women's Handball Championship (2026)",
+        "round": "Final Round, Quarterfinals",
+        "date": "2026-11-30",
+        "date_display": "30.11.2026",
+        "time": "15:00",
+        "attendance": "",
+        "venue": "Olympic Training Centre (Almaty)",
+        "referees": "Zakhro Allayarova / Sevara Razakbergenova",
+        "team_a": "Japan",
+        "team_b": "India",
+        "score_a": 47,
+        "score_b": 9,
+        "half_score_1": "25 - 5",
+        "half_score_2": "22 - 4",
+        "half1_a": 25,
+        "half1_b": 5,
+        "half2_a": 22,
+        "half2_b": 4
+      },
+      "teams": {
+        "a": {
+          "slot": "a",
+          "team": "Japan",
+          "opponent": "India",
+          "coach": "Morten Roneklint Soubak",
+          "score": 47,
+          "opponent_score": 9,
+          "players": [
+            {
+              "jersey": "3",
+              "name": "HATSUMI Miyako",
+              "team": "Japan",
+              "opponent": "India",
+              "tot": {
+                "g": 0,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 1,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.5
+            },
+            {
+              "jersey": "5",
+              "name": "KINJO Arisa",
+              "team": "Japan",
+              "opponent": "India",
+              "tot": {
+                "g": 1,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 2
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 1,
+              "st": 1,
+              "2m": 0,
+              "val": -0.5
+            },
+            {
+              "jersey": "13",
+              "name": "NAKAYAMA Kaho",
+              "team": "Japan",
+              "opponent": "India",
+              "tot": {
+                "g": 6,
+                "a": 7
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 4,
+                  "a": 5
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 2,
+                  "a": 2
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 1,
+              "e7": 0,
+              "tr": 1,
+              "st": 2,
+              "2m": 0,
+              "val": 6.25
+            },
+            {
+              "jersey": "17",
+              "name": "OHMATSUZAWA Ayaka",
+              "team": "Japan",
+              "opponent": "India",
+              "tot": {
+                "g": 5,
+                "a": 6
+              },
+              "areas": {
+                "9m": {
+                  "g": 3,
+                  "a": 4
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 2,
+              "e7": 1,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 7.5
+            },
+            {
+              "jersey": "18",
+              "name": "HAMAGUCHI Mao",
+              "team": "Japan",
+              "opponent": "India",
+              "tot": {
+                "g": 2,
+                "a": 2
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 2,
+                  "a": 2
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 2.0
+            },
+            {
+              "jersey": "21",
+              "name": "WADA Kaoru",
+              "team": "Japan",
+              "opponent": "India",
+              "tot": {
+                "g": 8,
+                "a": 9
+              },
+              "areas": {
+                "9m": {
+                  "g": 3,
+                  "a": 4
+                },
+                "6m": {
+                  "g": 2,
+                  "a": 2
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 3,
+                  "a": 3
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": 8.5
+            },
+            {
+              "jersey": "23",
+              "name": "AIZAWA Natsuki",
+              "team": "Japan",
+              "opponent": "India",
+              "tot": {
+                "g": 3,
+                "a": 5
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 2,
+                  "a": 3
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 1,
+                  "a": 2
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.5
+            },
+            {
+              "jersey": "25",
+              "name": "HOSOE Mizuki",
+              "team": "Japan",
+              "opponent": "India",
+              "tot": {
+                "g": 4,
+                "a": 4
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 4,
+                  "a": 4
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 4.75
+            },
+            {
+              "jersey": "27",
+              "name": "FUJITA Asuka",
+              "team": "Japan",
+              "opponent": "India",
+              "tot": {
+                "g": 8,
+                "a": 9
+              },
+              "areas": {
+                "9m": {
+                  "g": 4,
+                  "a": 5
+                },
+                "6m": {
+                  "g": 3,
+                  "a": 3
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 7.5
+            },
+            {
+              "jersey": "32",
+              "name": "SASAKI Haruno",
+              "team": "Japan",
+              "opponent": "India",
+              "tot": {
+                "g": 2,
+                "a": 2
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 1,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 2.5
+            },
+            {
+              "jersey": "39",
+              "name": "GRAY Clare Francis",
+              "team": "Japan",
+              "opponent": "India",
+              "tot": {
+                "g": 2,
+                "a": 2
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": 2.5
+            },
+            {
+              "jersey": "51",
+              "name": "YOSHIDOME Yuki",
+              "team": "Japan",
+              "opponent": "India",
+              "tot": {
+                "g": 3,
+                "a": 4
+              },
+              "areas": {
+                "9m": {
+                  "g": 2,
+                  "a": 3
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 1,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": 3.75
+            },
+            {
+              "jersey": "65",
+              "name": "NAKAO Ai",
+              "team": "Japan",
+              "opponent": "India",
+              "tot": {
+                "g": 2,
+                "a": 2
+              },
+              "areas": {
+                "9m": {
+                  "g": 2,
+                  "a": 2
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": 3.0
+            },
+            {
+              "jersey": "77",
+              "name": "UESHIMA Aki",
+              "team": "Japan",
+              "opponent": "India",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 5.0
+            },
+            {
+              "jersey": "84",
+              "name": "HIGA Kaede",
+              "team": "Japan",
+              "opponent": "India",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 1,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": 10.75
+            },
+            {
+              "jersey": "89",
+              "name": "ISHIKAWA Sora",
+              "team": "Japan",
+              "opponent": "India",
+              "tot": {
+                "g": 1,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": 2.0
+            }
+          ],
+          "bench": {
+            "as": 0,
+            "e7": 0,
+            "tr": 0,
+            "st": 0,
+            "2m": 0
+          },
+          "player_total": {
+            "tot": {
+              "g": 47,
+              "a": 57
+            },
+            "areas": {
+              "9m": {
+                "g": 16,
+                "a": 22
+              },
+              "6m": {
+                "g": 21,
+                "a": 24
+              },
+              "Wng": {
+                "g": 0,
+                "a": 0
+              },
+              "7m": {
+                "g": 3,
+                "a": 4
+              },
+              "FB": {
+                "g": 7,
+                "a": 7
+              },
+              "Brk": {
+                "g": 0,
+                "a": 0
+              }
+            },
+            "as": 5,
+            "e7": 3,
+            "tr": 2,
+            "st": 9,
+            "2m": 0
+          },
+          "goalkeepers": [
+            {
+              "jersey": "77",
+              "name": "UESHIMA Aki",
+              "team": "Japan",
+              "opponent": "India",
+              "tot": {
+                "s": 5,
+                "sh": 9
+              },
+              "areas": {
+                "9m": {
+                  "s": 4,
+                  "sh": 5
+                },
+                "6m": {
+                  "s": 1,
+                  "sh": 2
+                },
+                "Wng": {
+                  "s": 0,
+                  "sh": 1
+                },
+                "7m": {
+                  "s": 0,
+                  "sh": 1
+                },
+                "FB": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 0
+                }
+              },
+              "val": 5.0
+            },
+            {
+              "jersey": "84",
+              "name": "HIGA Kaede",
+              "team": "Japan",
+              "opponent": "India",
+              "tot": {
+                "s": 7,
+                "sh": 12
+              },
+              "areas": {
+                "9m": {
+                  "s": 4,
+                  "sh": 6
+                },
+                "6m": {
+                  "s": 2,
+                  "sh": 2
+                },
+                "Wng": {
+                  "s": 0,
+                  "sh": 1
+                },
+                "7m": {
+                  "s": 1,
+                  "sh": 1
+                },
+                "FB": {
+                  "s": 0,
+                  "sh": 1
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 1
+                }
+              },
+              "val": 10.75
+            }
+          ],
+          "gk_total": {
+            "tot": {
+              "s": 12,
+              "sh": 21
+            },
+            "areas": {
+              "9m": {
+                "s": 8,
+                "sh": 11
+              },
+              "6m": {
+                "s": 3,
+                "sh": 4
+              },
+              "Wng": {
+                "s": 0,
+                "sh": 2
+              },
+              "7m": {
+                "s": 1,
+                "sh": 2
+              },
+              "FB": {
+                "s": 0,
+                "sh": 1
+              },
+              "Brk": {
+                "s": 0,
+                "sh": 1
+              }
+            }
+          },
+          "gk_pdf_total": {
+            "tot": {
+              "s": 12,
+              "sh": 21
+            },
+            "areas": {
+              "9m": {
+                "s": 8,
+                "sh": 11
+              },
+              "6m": {
+                "s": 3,
+                "sh": 4
+              },
+              "Wng": {
+                "s": 0,
+                "sh": 2
+              },
+              "7m": {
+                "s": 1,
+                "sh": 2
+              },
+              "FB": {
+                "s": 0,
+                "sh": 1
+              },
+              "Brk": {
+                "s": 0,
+                "sh": 1
+              }
+            }
+          }
+        },
+        "b": {
+          "slot": "b",
+          "team": "India",
+          "opponent": "Japan",
+          "coach": "Sachin Chaudhary",
+          "score": 9,
+          "opponent_score": 47,
+          "players": [
+            {
+              "jersey": "1",
+              "name": "POOJA Srinivasa",
+              "team": "India",
+              "opponent": "Japan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            },
+            {
+              "jersey": "3",
+              "name": "BHAWANA Bhawana",
+              "team": "India",
+              "opponent": "Japan",
+              "tot": {
+                "g": 0,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 2
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 2,
+              "e7": 0,
+              "tr": 4,
+              "st": 0,
+              "2m": 0,
+              "val": -4.0
+            },
+            {
+              "jersey": "4",
+              "name": "DEVI Jagriti",
+              "team": "India",
+              "opponent": "Japan",
+              "tot": {
+                "g": 1,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 3
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 1,
+              "tr": 1,
+              "st": 0,
+              "2m": 1,
+              "val": -2.5
+            },
+            {
+              "jersey": "6",
+              "name": "SINGH Samriddhi",
+              "team": "India",
+              "opponent": "Japan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            },
+            {
+              "jersey": "7",
+              "name": "SHARMA Mitali",
+              "team": "India",
+              "opponent": "Japan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            },
+            {
+              "jersey": "8",
+              "name": "DEVI Shivani",
+              "team": "India",
+              "opponent": "Japan",
+              "tot": {
+                "g": 1,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 2
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 7,
+              "st": 1,
+              "2m": 0,
+              "val": -6.5
+            },
+            {
+              "jersey": "9",
+              "name": "THAKUR Priyanka",
+              "team": "India",
+              "opponent": "Japan",
+              "tot": {
+                "g": 3,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 1,
+                  "a": 1
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 1.5
+            },
+            {
+              "jersey": "10",
+              "name": "THAKUR Shalini",
+              "team": "India",
+              "opponent": "Japan",
+              "tot": {
+                "g": 0,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 1,
+              "tr": 2,
+              "st": 0,
+              "2m": 0,
+              "val": -1.5
+            },
+            {
+              "jersey": "11",
+              "name": "SHARMA Gulshan",
+              "team": "India",
+              "opponent": "Japan",
+              "tot": {
+                "g": 2,
+                "a": 7
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 4
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 1,
+                  "a": 1
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 7,
+              "st": 0,
+              "2m": 0,
+              "val": -8.5
+            },
+            {
+              "jersey": "12",
+              "name": "KUMARI Diksha",
+              "team": "India",
+              "opponent": "Japan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": -14.75
+            },
+            {
+              "jersey": "15",
+              "name": "SURKSHA Surksha",
+              "team": "India",
+              "opponent": "Japan",
+              "tot": {
+                "g": 2,
+                "a": 4
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 3
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 1,
+                  "a": 1
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": -0.75
+            },
+            {
+              "jersey": "21",
+              "name": "THAKUR Kritika",
+              "team": "India",
+              "opponent": "Japan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            },
+            {
+              "jersey": "24",
+              "name": "TRIPATHI Aradhana",
+              "team": "India",
+              "opponent": "Japan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": -1.0
+            },
+            {
+              "jersey": "25",
+              "name": "TEENA Teena",
+              "team": "India",
+              "opponent": "Japan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 1,
+              "tr": 0,
+              "st": 0,
+              "2m": 1,
+              "val": -0.5
+            },
+            {
+              "jersey": "26",
+              "name": "BOSE Disha",
+              "team": "India",
+              "opponent": "Japan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            },
+            {
+              "jersey": "77",
+              "name": "SHARMA Kashish",
+              "team": "India",
+              "opponent": "Japan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            }
+          ],
+          "bench": {
+            "as": 0,
+            "e7": 0,
+            "tr": 0,
+            "st": 0,
+            "2m": 0
+          },
+          "player_total": {
+            "tot": {
+              "g": 9,
+              "a": 24
+            },
+            "areas": {
+              "9m": {
+                "g": 3,
+                "a": 13
+              },
+              "6m": {
+                "g": 1,
+                "a": 4
+              },
+              "Wng": {
+                "g": 2,
+                "a": 2
+              },
+              "7m": {
+                "g": 1,
+                "a": 3
+              },
+              "FB": {
+                "g": 1,
+                "a": 1
+              },
+              "Brk": {
+                "g": 1,
+                "a": 1
+              }
+            },
+            "as": 2,
+            "e7": 3,
+            "tr": 23,
+            "st": 2,
+            "2m": 2
+          },
+          "goalkeepers": [
+            {
+              "jersey": "12",
+              "name": "KUMARI Diksha",
+              "team": "India",
+              "opponent": "Japan",
+              "tot": {
+                "s": 5,
+                "sh": 52
+              },
+              "areas": {
+                "9m": {
+                  "s": 3,
+                  "sh": 19
+                },
+                "6m": {
+                  "s": 2,
+                  "sh": 23
+                },
+                "Wng": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "7m": {
+                  "s": 0,
+                  "sh": 3
+                },
+                "FB": {
+                  "s": 0,
+                  "sh": 7
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 0
+                }
+              },
+              "val": -14.75
+            }
+          ],
+          "gk_total": {
+            "tot": {
+              "s": 5,
+              "sh": 52
+            },
+            "areas": {
+              "9m": {
+                "s": 3,
+                "sh": 19
+              },
+              "6m": {
+                "s": 2,
+                "sh": 23
+              },
+              "Wng": {
+                "s": 0,
+                "sh": 0
+              },
+              "7m": {
+                "s": 0,
+                "sh": 3
+              },
+              "FB": {
+                "s": 0,
+                "sh": 7
+              },
+              "Brk": {
+                "s": 0,
+                "sh": 0
+              }
+            }
+          },
+          "gk_pdf_total": {
+            "tot": {
+              "s": 5,
+              "sh": 52
+            },
+            "areas": {
+              "9m": {
+                "s": 3,
+                "sh": 19
+              },
+              "6m": {
+                "s": 2,
+                "sh": 23
+              },
+              "Wng": {
+                "s": 0,
+                "sh": 0
+              },
+              "7m": {
+                "s": 0,
+                "sh": 3
+              },
+              "FB": {
+                "s": 0,
+                "sh": 7
+              },
+              "Brk": {
+                "s": 0,
+                "sh": 0
+              }
+            }
+          }
+        }
+      },
+      "timeline": {
+        "status": "OK",
+        "message": "Parsed cleanly.",
+        "event_count": 56,
+        "final_a": 47,
+        "final_b": 9,
+        "buckets": [
+          {
+            "label": "0-5",
+            "a": 5,
+            "b": 0
+          },
+          {
+            "label": "5-10",
+            "a": 3,
+            "b": 1
+          },
+          {
+            "label": "10-15",
+            "a": 4,
+            "b": 2
+          },
+          {
+            "label": "15-20",
+            "a": 4,
+            "b": 1
+          },
+          {
+            "label": "20-25",
+            "a": 5,
+            "b": 0
+          },
+          {
+            "label": "25-30",
+            "a": 4,
+            "b": 1
+          },
+          {
+            "label": "30-35",
+            "a": 4,
+            "b": 0
+          },
+          {
+            "label": "35-40",
+            "a": 3,
+            "b": 0
+          },
+          {
+            "label": "40-45",
+            "a": 4,
+            "b": 1
+          },
+          {
+            "label": "45-50",
+            "a": 3,
+            "b": 1
+          },
+          {
+            "label": "50-55",
+            "a": 5,
+            "b": 0
+          },
+          {
+            "label": "55-60",
+            "a": 3,
+            "b": 2
+          }
+        ],
+        "unmatched": []
+      },
+      "validation": {
+        "status": "OK",
+        "error_count": 0,
+        "warning_count": 0,
+        "note_count": 0,
+        "checks": [
+          {
+            "id": 1,
+            "name": "Player/GK Sum vs TOTAL",
+            "status": "OK",
+            "details": "All players & GKs match PDF TOTAL",
+            "notes": []
+          },
+          {
+            "id": 2,
+            "name": "6-Area Sum vs Tot",
+            "status": "OK",
+            "details": "All 6-area sums verified",
+            "notes": []
+          },
+          {
+            "id": 3,
+            "name": "Team TOTAL Goals vs Match Score",
+            "status": "OK",
+            "details": "Japan 47 == 47, India 9 == 9",
+            "notes": []
+          },
+          {
+            "id": 4,
+            "name": "GK Conceded vs Opponent Score",
+            "status": "OK",
+            "details": "Japan GK 9==9, India GK 47==47",
+            "notes": []
+          },
+          {
+            "id": 5,
+            "name": "Timeline Final Score vs Match Score",
+            "status": "OK",
+            "details": "Timeline 47-9 (56 goals) matches final score",
+            "notes": []
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
+      "match_id": "261130_Korea-Hongkong",
+      "filename": "261130_Korea-Hongkong.pdf",
+      "file_mtime": 1796069511.038,
+      "meta": {
+        "tournament": "21st Asian Women's Handball Championship (2026)",
+        "round": "Final Round, Quarterfinals",
+        "date": "2026-11-30",
+        "date_display": "30.11.2026",
+        "time": "17:00",
+        "attendance": "",
+        "venue": "Olympic Training Centre (Almaty)",
+        "referees": "Kosuke Tanaka / Ryusei Yokota",
+        "team_a": "Korea",
+        "team_b": "Hong Kong - China",
+        "score_a": 41,
+        "score_b": 18,
+        "half_score_1": "22 - 5",
+        "half_score_2": "19 - 13",
+        "half1_a": 22,
+        "half1_b": 5,
+        "half2_a": 19,
+        "half2_b": 13
+      },
+      "teams": {
+        "a": {
+          "slot": "a",
+          "team": "Korea",
+          "opponent": "Hong Kong - China",
+          "coach": "Kyechung Lee",
+          "score": 41,
+          "opponent_score": 18,
+          "players": [
+            {
+              "jersey": "4",
+              "name": "LEE Hyewon",
+              "team": "Korea",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 1,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 1,
+                  "a": 1
+                }
+              },
+              "as": 1,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 1,
+              "val": 0.5
+            },
+            {
+              "jersey": "7",
+              "name": "LEE Wonjung",
+              "team": "Korea",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 5,
+                "a": 5
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 3,
+                  "a": 3
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 2,
+                  "a": 2
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": 6.0
+            },
+            {
+              "jersey": "9",
+              "name": "SEO Aru",
+              "team": "Korea",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 2,
+                "a": 4
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 1
+                },
+                "7m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 2
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 1,
+              "st": 1,
+              "2m": 1,
+              "val": -1.75
+            },
+            {
+              "jersey": "11",
+              "name": "KIM Yeonwoo",
+              "team": "Korea",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 2,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 1
+                }
+              },
+              "as": 1,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 1.75
+            },
+            {
+              "jersey": "12",
+              "name": "JEONG Jinhui",
+              "team": "Korea",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": -2.0
+            },
+            {
+              "jersey": "13",
+              "name": "JEONG Hyunhui",
+              "team": "Korea",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 2,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 1
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 1.25
+            },
+            {
+              "jersey": "16",
+              "name": "PARK Saeyoung",
+              "team": "Korea",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 8.25
+            },
+            {
+              "jersey": "19",
+              "name": "KANG Eunhye",
+              "team": "Korea",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 3,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 3,
+                  "a": 3
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 1,
+              "val": 0.75
+            },
+            {
+              "jersey": "20",
+              "name": "JO Eunbeen",
+              "team": "Korea",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 3,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 1,
+                  "a": 1
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 1,
+              "val": 1.5
+            },
+            {
+              "jersey": "23",
+              "name": "KIM Minseo",
+              "team": "Korea",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 3,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 2,
+                  "a": 2
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 1,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 4.0
+            },
+            {
+              "jersey": "24",
+              "name": "KIM Sora",
+              "team": "Korea",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 1,
+                "a": 2
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 2
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            },
+            {
+              "jersey": "26",
+              "name": "CHA Seoyeon",
+              "team": "Korea",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 3,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 3,
+                  "a": 3
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 3.0
+            },
+            {
+              "jersey": "27",
+              "name": "JEON Jiyeon",
+              "team": "Korea",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 6,
+                "a": 7
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 3,
+                  "a": 3
+                },
+                "7m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": 6.0
+            },
+            {
+              "jersey": "28",
+              "name": "JO Suyeon",
+              "team": "Korea",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 2,
+                "a": 2
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 1,
+                  "a": 1
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 2.0
+            },
+            {
+              "jersey": "30",
+              "name": "HUR Youjin",
+              "team": "Korea",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 3,
+                "a": 4
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 2,
+                  "a": 2
+                }
+              },
+              "as": 2,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": 6.5
+            },
+            {
+              "jersey": "31",
+              "name": "GIM Boeun",
+              "team": "Korea",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 5,
+                "a": 5
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 2,
+                  "a": 2
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 3,
+                  "a": 3
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 5.0
+            }
+          ],
+          "bench": {
+            "as": 0,
+            "e7": 0,
+            "tr": 0,
+            "st": 0,
+            "2m": 0
+          },
+          "player_total": {
+            "tot": {
+              "g": 41,
+              "a": 48
+            },
+            "areas": {
+              "9m": {
+                "g": 5,
+                "a": 6
+              },
+              "6m": {
+                "g": 9,
+                "a": 11
+              },
+              "Wng": {
+                "g": 9,
+                "a": 10
+              },
+              "7m": {
+                "g": 3,
+                "a": 3
+              },
+              "FB": {
+                "g": 10,
+                "a": 11
+              },
+              "Brk": {
+                "g": 5,
+                "a": 7
+              }
+            },
+            "as": 5,
+            "e7": 0,
+            "tr": 1,
+            "st": 4,
+            "2m": 4
+          },
+          "goalkeepers": [
+            {
+              "jersey": "12",
+              "name": "JEONG Jinhui",
+              "team": "Korea",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "s": 2,
+                "sh": 12
+              },
+              "areas": {
+                "9m": {
+                  "s": 1,
+                  "sh": 5
+                },
+                "6m": {
+                  "s": 0,
+                  "sh": 1
+                },
+                "Wng": {
+                  "s": 1,
+                  "sh": 3
+                },
+                "7m": {
+                  "s": 0,
+                  "sh": 1
+                },
+                "FB": {
+                  "s": 0,
+                  "sh": 1
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 1
+                }
+              },
+              "val": -2.0
+            },
+            {
+              "jersey": "16",
+              "name": "PARK Saeyoung",
+              "team": "Korea",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "s": 8,
+                "sh": 16
+              },
+              "areas": {
+                "9m": {
+                  "s": 5,
+                  "sh": 9
+                },
+                "6m": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "Wng": {
+                  "s": 2,
+                  "sh": 3
+                },
+                "7m": {
+                  "s": 0,
+                  "sh": 1
+                },
+                "FB": {
+                  "s": 1,
+                  "sh": 2
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 1
+                }
+              },
+              "val": 8.25
+            }
+          ],
+          "gk_total": {
+            "tot": {
+              "s": 10,
+              "sh": 28
+            },
+            "areas": {
+              "9m": {
+                "s": 6,
+                "sh": 14
+              },
+              "6m": {
+                "s": 0,
+                "sh": 1
+              },
+              "Wng": {
+                "s": 3,
+                "sh": 6
+              },
+              "7m": {
+                "s": 0,
+                "sh": 2
+              },
+              "FB": {
+                "s": 1,
+                "sh": 3
+              },
+              "Brk": {
+                "s": 0,
+                "sh": 2
+              }
+            }
+          },
+          "gk_pdf_total": {
+            "tot": {
+              "s": 10,
+              "sh": 28
+            },
+            "areas": {
+              "9m": {
+                "s": 6,
+                "sh": 14
+              },
+              "6m": {
+                "s": 0,
+                "sh": 1
+              },
+              "Wng": {
+                "s": 3,
+                "sh": 6
+              },
+              "7m": {
+                "s": 0,
+                "sh": 2
+              },
+              "FB": {
+                "s": 1,
+                "sh": 3
+              },
+              "Brk": {
+                "s": 0,
+                "sh": 2
+              }
+            }
+          }
+        },
+        "b": {
+          "slot": "b",
+          "team": "Hong Kong - China",
+          "opponent": "Korea",
+          "coach": "Tsz Yan Ko",
+          "score": 18,
+          "opponent_score": 41,
+          "players": [
+            {
+              "jersey": "1",
+              "name": "CHEUNG Hoi Yan",
+              "team": "Hong Kong - China",
+              "opponent": "Korea",
+              "tot": {
+                "g": 0,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 1
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": -0.75
+            },
+            {
+              "jersey": "2",
+              "name": "TAN Nim Chun",
+              "team": "Hong Kong - China",
+              "opponent": "Korea",
+              "tot": {
+                "g": 1,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 1,
+                  "a": 1
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 1.0
+            },
+            {
+              "jersey": "3",
+              "name": "LEUNG Wing Yin",
+              "team": "Hong Kong - China",
+              "opponent": "Korea",
+              "tot": {
+                "g": 1,
+                "a": 4
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 2
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 1,
+                  "a": 1
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 2,
+              "st": 0,
+              "2m": 0,
+              "val": -1.5
+            },
+            {
+              "jersey": "5",
+              "name": "WONG Pui Tung",
+              "team": "Hong Kong - China",
+              "opponent": "Korea",
+              "tot": {
+                "g": 2,
+                "a": 5
+              },
+              "areas": {
+                "9m": {
+                  "g": 2,
+                  "a": 5
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.5
+            },
+            {
+              "jersey": "8",
+              "name": "SZE Yan Yee",
+              "team": "Hong Kong - China",
+              "opponent": "Korea",
+              "tot": {
+                "g": 2,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 1,
+                  "a": 1
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            },
+            {
+              "jersey": "9",
+              "name": "LAM Cheuk Ki",
+              "team": "Hong Kong - China",
+              "opponent": "Korea",
+              "tot": {
+                "g": 1,
+                "a": 2
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 1,
+                  "a": 2
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.25
+            },
+            {
+              "jersey": "10",
+              "name": "MAO Loi",
+              "team": "Hong Kong - China",
+              "opponent": "Korea",
+              "tot": {
+                "g": 1,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            },
+            {
+              "jersey": "12",
+              "name": "HO Tsz Ching",
+              "team": "Hong Kong - China",
+              "opponent": "Korea",
+              "tot": {
+                "g": 1,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 1,
+                  "a": 1
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 2.5
+            },
+            {
+              "jersey": "16",
+              "name": "TSANG Yuen Lam",
+              "team": "Hong Kong - China",
+              "opponent": "Korea",
+              "tot": {
+                "g": 1,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            },
+            {
+              "jersey": "18",
+              "name": "CHONG Sze Ki",
+              "team": "Hong Kong - China",
+              "opponent": "Korea",
+              "tot": {
+                "g": 5,
+                "a": 7
+              },
+              "areas": {
+                "9m": {
+                  "g": 3,
+                  "a": 5
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 3.5
+            },
+            {
+              "jersey": "20",
+              "name": "WONG Lok Wing",
+              "team": "Hong Kong - China",
+              "opponent": "Korea",
+              "tot": {
+                "g": 1,
+                "a": 2
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 2
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 1,
+              "val": -2.0
+            },
+            {
+              "jersey": "23",
+              "name": "WONG Kit Wah",
+              "team": "Hong Kong - China",
+              "opponent": "Korea",
+              "tot": {
+                "g": 1,
+                "a": 2
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 1
+                },
+                "7m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": -0.25
+            },
+            {
+              "jersey": "27",
+              "name": "KONG Yuk Ying",
+              "team": "Hong Kong - China",
+              "opponent": "Korea",
+              "tot": {
+                "g": 1,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 2,
+              "st": 0,
+              "2m": 0,
+              "val": 0.5
+            },
+            {
+              "jersey": "28",
+              "name": "LAM Hiu Tung",
+              "team": "Hong Kong - China",
+              "opponent": "Korea",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": -5.5
+            },
+            {
+              "jersey": "69",
+              "name": "SUEN Ho Yi",
+              "team": "Hong Kong - China",
+              "opponent": "Korea",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": -5.0
+            },
+            {
+              "jersey": "95",
+              "name": "TSANG Ka Yuk",
+              "team": "Hong Kong - China",
+              "opponent": "Korea",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": -3.0
+            }
+          ],
+          "bench": {
+            "as": 0,
+            "e7": 0,
+            "tr": 0,
+            "st": 0,
+            "2m": 0
+          },
+          "player_total": {
+            "tot": {
+              "g": 18,
+              "a": 31
+            },
+            "areas": {
+              "9m": {
+                "g": 8,
+                "a": 16
+              },
+              "6m": {
+                "g": 1,
+                "a": 2
+              },
+              "Wng": {
+                "g": 3,
+                "a": 6
+              },
+              "7m": {
+                "g": 2,
+                "a": 2
+              },
+              "FB": {
+                "g": 2,
+                "a": 3
+              },
+              "Brk": {
+                "g": 2,
+                "a": 2
+              }
+            },
+            "as": 0,
+            "e7": 0,
+            "tr": 8,
+            "st": 0,
+            "2m": 1
+          },
+          "goalkeepers": [
+            {
+              "jersey": "28",
+              "name": "LAM Hiu Tung",
+              "team": "Hong Kong - China",
+              "opponent": "Korea",
+              "tot": {
+                "s": 0,
+                "sh": 11
+              },
+              "areas": {
+                "9m": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "6m": {
+                  "s": 0,
+                  "sh": 4
+                },
+                "Wng": {
+                  "s": 0,
+                  "sh": 5
+                },
+                "7m": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "FB": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 2
+                }
+              },
+              "val": -5.5
+            },
+            {
+              "jersey": "69",
+              "name": "SUEN Ho Yi",
+              "team": "Hong Kong - China",
+              "opponent": "Korea",
+              "tot": {
+                "s": 2,
+                "sh": 18
+              },
+              "areas": {
+                "9m": {
+                  "s": 1,
+                  "sh": 5
+                },
+                "6m": {
+                  "s": 0,
+                  "sh": 2
+                },
+                "Wng": {
+                  "s": 1,
+                  "sh": 3
+                },
+                "7m": {
+                  "s": 0,
+                  "sh": 1
+                },
+                "FB": {
+                  "s": 0,
+                  "sh": 5
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 2
+                }
+              },
+              "val": -5.0
+            },
+            {
+              "jersey": "95",
+              "name": "TSANG Ka Yuk",
+              "team": "Hong Kong - China",
+              "opponent": "Korea",
+              "tot": {
+                "s": 1,
+                "sh": 15
+              },
+              "areas": {
+                "9m": {
+                  "s": 0,
+                  "sh": 1
+                },
+                "6m": {
+                  "s": 0,
+                  "sh": 3
+                },
+                "Wng": {
+                  "s": 0,
+                  "sh": 2
+                },
+                "7m": {
+                  "s": 0,
+                  "sh": 2
+                },
+                "FB": {
+                  "s": 1,
+                  "sh": 6
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 1
+                }
+              },
+              "val": -3.0
+            }
+          ],
+          "gk_total": {
+            "tot": {
+              "s": 3,
+              "sh": 44
+            },
+            "areas": {
+              "9m": {
+                "s": 1,
+                "sh": 6
+              },
+              "6m": {
+                "s": 0,
+                "sh": 9
+              },
+              "Wng": {
+                "s": 1,
+                "sh": 10
+              },
+              "7m": {
+                "s": 0,
+                "sh": 3
+              },
+              "FB": {
+                "s": 1,
+                "sh": 11
+              },
+              "Brk": {
+                "s": 0,
+                "sh": 5
+              }
+            }
+          },
+          "gk_pdf_total": {
+            "tot": {
+              "s": 3,
+              "sh": 44
+            },
+            "areas": {
+              "9m": {
+                "s": 1,
+                "sh": 6
+              },
+              "6m": {
+                "s": 0,
+                "sh": 9
+              },
+              "Wng": {
+                "s": 1,
+                "sh": 10
+              },
+              "7m": {
+                "s": 0,
+                "sh": 3
+              },
+              "FB": {
+                "s": 2,
+                "sh": 11
+              },
+              "Brk": {
+                "s": 0,
+                "sh": 5
+              }
+            }
+          }
+        }
+      },
+      "timeline": {
+        "status": "OK",
+        "message": "Parsed cleanly.",
+        "event_count": 59,
+        "final_a": 41,
+        "final_b": 18,
+        "buckets": [
+          {
+            "label": "0-5",
+            "a": 4,
+            "b": 2
+          },
+          {
+            "label": "5-10",
+            "a": 4,
+            "b": 0
+          },
+          {
+            "label": "10-15",
+            "a": 3,
+            "b": 1
+          },
+          {
+            "label": "15-20",
+            "a": 2,
+            "b": 1
+          },
+          {
+            "label": "20-25",
+            "a": 4,
+            "b": 0
+          },
+          {
+            "label": "25-30",
+            "a": 5,
+            "b": 1
+          },
+          {
+            "label": "30-35",
+            "a": 3,
+            "b": 0
+          },
+          {
+            "label": "35-40",
+            "a": 3,
+            "b": 2
+          },
+          {
+            "label": "40-45",
+            "a": 4,
+            "b": 3
+          },
+          {
+            "label": "45-50",
+            "a": 7,
+            "b": 6
+          },
+          {
+            "label": "50-55",
+            "a": 0,
+            "b": 0
+          },
+          {
+            "label": "55-60",
+            "a": 2,
+            "b": 2
+          }
+        ],
+        "unmatched": []
+      },
+      "validation": {
+        "status": "OK",
+        "error_count": 0,
+        "warning_count": 0,
+        "note_count": 1,
+        "checks": [
+          {
+            "id": 1,
+            "name": "Player/GK Sum vs TOTAL",
+            "status": "OK",
+            "details": "All players & GKs match PDF TOTAL (1 PDF source note)",
+            "notes": [
+              "Toma-soft PDF source typo in Hong Kong - China GK TOTAL FB cell (PDF prints 2/11, individual GKs sum to 1/11). Dashboard uses verified individual GK sum 1/11."
+            ]
+          },
+          {
+            "id": 2,
+            "name": "6-Area Sum vs Tot",
+            "status": "OK",
+            "details": "All 6-area sums verified",
+            "notes": []
+          },
+          {
+            "id": 3,
+            "name": "Team TOTAL Goals vs Match Score",
+            "status": "OK",
+            "details": "Korea 41 == 41, Hong Kong - China 18 == 18",
+            "notes": []
+          },
+          {
+            "id": 4,
+            "name": "GK Conceded vs Opponent Score",
+            "status": "OK",
+            "details": "Korea GK 18==18, Hong Kong - China GK 41==41",
+            "notes": []
+          },
+          {
+            "id": 5,
+            "name": "Timeline Final Score vs Match Score",
+            "status": "OK",
+            "details": "Timeline 41-18 (59 goals) matches final score",
+            "notes": []
+          }
+        ],
+        "notes": [
+          "Toma-soft PDF source typo in Hong Kong - China GK TOTAL FB cell (PDF prints 2/11, individual GKs sum to 1/11). Dashboard uses verified individual GK sum 1/11."
+        ]
       }
     }
   ],
