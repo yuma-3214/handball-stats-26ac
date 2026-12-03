@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T22:55:19+05:00",
+  "generated_at": "2026-12-03T11:56:48+05:00",
   "tournament_name": "21st Asian Women's Handball Championship (2026)",
   "default_team": "Japan",
   "pdf_source": "26AC_Official-Stats",
   "summary": {
-    "total_pdfs": 28,
-    "parsed_matches": 28,
+    "total_pdfs": 29,
+    "parsed_matches": 29,
     "ok_matches": 28,
-    "warning_matches": 0,
+    "warning_matches": 1,
     "error_matches": 0,
     "teams": [
       "Australia",
@@ -39651,6 +39651,1932 @@
         ],
         "notes": [
           "Uzbekistan GK conceded 37 (44-7) vs China score 38 (+1 empty-net / non-GK goal(s))"
+        ]
+      }
+    },
+    {
+      "match_id": "261130_Kzakhstan-Iran",
+      "filename": "261130_Kzakhstan-Iran.pdf",
+      "file_mtime": 1796147675.872,
+      "meta": {
+        "tournament": "21st Asian Women's Handball Championship (2026)",
+        "round": "Final Round, Quarterfinals",
+        "date": "2026-11-30",
+        "date_display": "30.11.2026",
+        "time": "13:00",
+        "attendance": "500",
+        "venue": "Olympic Training Centre (Almaty)",
+        "referees": "Jinsu Kwon / Doyong Kim",
+        "team_a": "Kazakhstan",
+        "team_b": "Iran",
+        "score_a": 37,
+        "score_b": 39,
+        "half_score_1": "14 - 13",
+        "half_score_2": "14 - 15",
+        "half1_a": 14,
+        "half1_b": 13,
+        "half2_a": 14,
+        "half2_b": 15
+      },
+      "teams": {
+        "a": {
+          "slot": "a",
+          "team": "Kazakhstan",
+          "opponent": "Iran",
+          "coach": "Marina Pikalova",
+          "score": 37,
+          "opponent_score": 39,
+          "players": [
+            {
+              "jersey": "1",
+              "name": "ZHAPAROVA Damira",
+              "team": "Kazakhstan",
+              "opponent": "Iran",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": -0.5
+            },
+            {
+              "jersey": "3",
+              "name": "SITNIKOVA Mariya",
+              "team": "Kazakhstan",
+              "opponent": "Iran",
+              "tot": {
+                "g": 2,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 1
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 1,
+              "val": 0.75
+            },
+            {
+              "jersey": "4",
+              "name": "REJEMETOVA Sevara",
+              "team": "Kazakhstan",
+              "opponent": "Iran",
+              "tot": {
+                "g": 8,
+                "a": 9
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 2,
+                  "a": 3
+                },
+                "7m": {
+                  "g": 2,
+                  "a": 2
+                },
+                "FB": {
+                  "g": 3,
+                  "a": 3
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 6.25
+            },
+            {
+              "jersey": "7",
+              "name": "ZHAPAROVA Aida",
+              "team": "Kazakhstan",
+              "opponent": "Iran",
+              "tot": {
+                "g": 1,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 3
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 1,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            },
+            {
+              "jersey": "9",
+              "name": "KHARDINA Veronika",
+              "team": "Kazakhstan",
+              "opponent": "Iran",
+              "tot": {
+                "g": 4,
+                "a": 9
+              },
+              "areas": {
+                "9m": {
+                  "g": 2,
+                  "a": 4
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 1,
+                  "a": 2
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 1,
+                  "a": 2
+                }
+              },
+              "as": 2,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": 0.75
+            },
+            {
+              "jersey": "10",
+              "name": "RADAYEVA Kristina",
+              "team": "Kazakhstan",
+              "opponent": "Iran",
+              "tot": {
+                "g": 2,
+                "a": 2
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 1,
+                  "a": 1
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 2.0
+            },
+            {
+              "jersey": "11",
+              "name": "ZVYAGINA Zlata",
+              "team": "Kazakhstan",
+              "opponent": "Iran",
+              "tot": {
+                "g": 0,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 1
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 2,
+              "st": 0,
+              "2m": 0,
+              "val": -2.75
+            },
+            {
+              "jersey": "12",
+              "name": "AITENOVA Zhannat",
+              "team": "Kazakhstan",
+              "opponent": "Iran",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 2,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": 4.75
+            },
+            {
+              "jersey": "14",
+              "name": "ABDIKHAMIT Arailym",
+              "team": "Kazakhstan",
+              "opponent": "Iran",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            },
+            {
+              "jersey": "15",
+              "name": "KHASSAKHANOVA Irina",
+              "team": "Kazakhstan",
+              "opponent": "Iran",
+              "tot": {
+                "g": 7,
+                "a": 12
+              },
+              "areas": {
+                "9m": {
+                  "g": 2,
+                  "a": 7
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 4,
+                  "a": 4
+                }
+              },
+              "as": 1,
+              "e7": 1,
+              "tr": 2,
+              "st": 0,
+              "2m": 0,
+              "val": 4.5
+            },
+            {
+              "jersey": "22",
+              "name": "MYRZAMSEIITOVA Madina",
+              "team": "Kazakhstan",
+              "opponent": "Iran",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            },
+            {
+              "jersey": "23",
+              "name": "GALYM Kyzzhibek",
+              "team": "Kazakhstan",
+              "opponent": "Iran",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": -1.0
+            },
+            {
+              "jersey": "55",
+              "name": "STEPANOVA Kristina",
+              "team": "Kazakhstan",
+              "opponent": "Iran",
+              "tot": {
+                "g": 7,
+                "a": 11
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 4,
+                  "a": 7
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 2
+                },
+                "Brk": {
+                  "g": 1,
+                  "a": 1
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 3.75
+            },
+            {
+              "jersey": "72",
+              "name": "KUANDYKOVA Zhanerke",
+              "team": "Kazakhstan",
+              "opponent": "Iran",
+              "tot": {
+                "g": 5,
+                "a": 8
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 2
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 2,
+                  "a": 2
+                },
+                "7m": {
+                  "g": 2,
+                  "a": 4
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 1,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 2.5
+            },
+            {
+              "jersey": "77",
+              "name": "FRANKOVSKAYA Yana",
+              "team": "Kazakhstan",
+              "opponent": "Iran",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            },
+            {
+              "jersey": "96",
+              "name": "ABILDA Dana",
+              "team": "Kazakhstan",
+              "opponent": "Iran",
+              "tot": {
+                "g": 1,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            }
+          ],
+          "bench": {
+            "as": 0,
+            "e7": 0,
+            "tr": 0,
+            "st": 0,
+            "2m": 0
+          },
+          "player_total": {
+            "tot": {
+              "g": 37,
+              "a": 59
+            },
+            "areas": {
+              "9m": {
+                "g": 9,
+                "a": 19
+              },
+              "6m": {
+                "g": 3,
+                "a": 4
+              },
+              "Wng": {
+                "g": 9,
+                "a": 15
+              },
+              "7m": {
+                "g": 5,
+                "a": 8
+              },
+              "FB": {
+                "g": 5,
+                "a": 6
+              },
+              "Brk": {
+                "g": 6,
+                "a": 7
+              }
+            },
+            "as": 7,
+            "e7": 1,
+            "tr": 8,
+            "st": 1,
+            "2m": 1
+          },
+          "goalkeepers": [
+            {
+              "jersey": "1",
+              "name": "ZHAPAROVA Damira",
+              "team": "Kazakhstan",
+              "opponent": "Iran",
+              "tot": {
+                "s": 0,
+                "sh": 1
+              },
+              "areas": {
+                "9m": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "6m": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "Wng": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "7m": {
+                  "s": 0,
+                  "sh": 1
+                },
+                "FB": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 0
+                }
+              },
+              "val": -0.5
+            },
+            {
+              "jersey": "12",
+              "name": "AITENOVA Zhannat",
+              "team": "Kazakhstan",
+              "opponent": "Iran",
+              "tot": {
+                "s": 12,
+                "sh": 47
+              },
+              "areas": {
+                "9m": {
+                  "s": 5,
+                  "sh": 21
+                },
+                "6m": {
+                  "s": 1,
+                  "sh": 3
+                },
+                "Wng": {
+                  "s": 1,
+                  "sh": 2
+                },
+                "7m": {
+                  "s": 1,
+                  "sh": 2
+                },
+                "FB": {
+                  "s": 1,
+                  "sh": 6
+                },
+                "Brk": {
+                  "s": 3,
+                  "sh": 13
+                }
+              },
+              "val": 4.75
+            },
+            {
+              "jersey": "23",
+              "name": "GALYM Kyzzhibek",
+              "team": "Kazakhstan",
+              "opponent": "Iran",
+              "tot": {
+                "s": 0,
+                "sh": 2
+              },
+              "areas": {
+                "9m": {
+                  "s": 0,
+                  "sh": 1
+                },
+                "6m": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "Wng": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "7m": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "FB": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 1
+                }
+              },
+              "val": -1.0
+            }
+          ],
+          "gk_total": {
+            "tot": {
+              "s": 12,
+              "sh": 50
+            },
+            "areas": {
+              "9m": {
+                "s": 5,
+                "sh": 22
+              },
+              "6m": {
+                "s": 1,
+                "sh": 3
+              },
+              "Wng": {
+                "s": 1,
+                "sh": 2
+              },
+              "7m": {
+                "s": 1,
+                "sh": 3
+              },
+              "FB": {
+                "s": 1,
+                "sh": 6
+              },
+              "Brk": {
+                "s": 3,
+                "sh": 14
+              }
+            }
+          },
+          "gk_pdf_total": {
+            "tot": {
+              "s": 12,
+              "sh": 50
+            },
+            "areas": {
+              "9m": {
+                "s": 5,
+                "sh": 22
+              },
+              "6m": {
+                "s": 1,
+                "sh": 3
+              },
+              "Wng": {
+                "s": 1,
+                "sh": 2
+              },
+              "7m": {
+                "s": 1,
+                "sh": 3
+              },
+              "FB": {
+                "s": 1,
+                "sh": 6
+              },
+              "Brk": {
+                "s": 3,
+                "sh": 14
+              }
+            }
+          }
+        },
+        "b": {
+          "slot": "b",
+          "team": "Iran",
+          "opponent": "Kazakhstan",
+          "coach": "Majid Rahimizadeh",
+          "score": 39,
+          "opponent_score": 37,
+          "players": [
+            {
+              "jersey": "1",
+              "name": "YARMOHAMMADTOUSKI Elnsaz",
+              "team": "Iran",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 3,
+              "e7": 0,
+              "tr": 1,
+              "st": 2,
+              "2m": 0,
+              "val": 11.5
+            },
+            {
+              "jersey": "4",
+              "name": "MERIKH Fatemeh",
+              "team": "Iran",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 11,
+                "a": 16
+              },
+              "areas": {
+                "9m": {
+                  "g": 7,
+                  "a": 9
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 3,
+                  "a": 4
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 3,
+              "st": 0,
+              "2m": 0,
+              "val": 3.75
+            },
+            {
+              "jersey": "6",
+              "name": "KARIMI Samin",
+              "team": "Iran",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            },
+            {
+              "jersey": "7",
+              "name": "NOSOOHI Shahrzad",
+              "team": "Iran",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 2,
+                "a": 4
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 1,
+                  "a": 2
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.25
+            },
+            {
+              "jersey": "8",
+              "name": "KARIMI Haniyeh",
+              "team": "Iran",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 3,
+                "a": 5
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 1,
+                  "a": 2
+                },
+                "7m": {
+                  "g": 1,
+                  "a": 2
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": 1.75
+            },
+            {
+              "jersey": "11",
+              "name": "NIKAN Elaheh",
+              "team": "Iran",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            },
+            {
+              "jersey": "12",
+              "name": "KHALILI BEHFAR Fatemeh",
+              "team": "Iran",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": -1.5
+            },
+            {
+              "jersey": "17",
+              "name": "BADVI Mehraban",
+              "team": "Iran",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 2,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 2
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 1,
+              "e7": 0,
+              "tr": 3,
+              "st": 0,
+              "2m": 0,
+              "val": -0.5
+            },
+            {
+              "jersey": "19",
+              "name": "NOROUZI KHORZOUGHI Hadiseh",
+              "team": "Iran",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 1,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 1,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": 1.0
+            },
+            {
+              "jersey": "20",
+              "name": "EIZADGASHB Bahar",
+              "team": "Iran",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 1,
+                "a": 2
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 1
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": 0.5
+            },
+            {
+              "jersey": "24",
+              "name": "BADVI Aseman",
+              "team": "Iran",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 15,
+                "a": 17
+              },
+              "areas": {
+                "9m": {
+                  "g": 8,
+                  "a": 10
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 7,
+                  "a": 7
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 4,
+              "st": 0,
+              "2m": 0,
+              "val": 10.0
+            },
+            {
+              "jersey": "27",
+              "name": "KIYANIARA Arezou",
+              "team": "Iran",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": 1.5
+            },
+            {
+              "jersey": "42",
+              "name": "HOSSEINI Seyedehleila",
+              "team": "Iran",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 2,
+                "a": 2
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 2.0
+            },
+            {
+              "jersey": "64",
+              "name": "ZENDEHBOUDI Negar",
+              "team": "Iran",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 1,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 1,
+                  "a": 1
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": 2.0
+            },
+            {
+              "jersey": "78",
+              "name": "GHASEMI Elnaz",
+              "team": "Iran",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 0,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 1
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 2,
+              "st": 0,
+              "2m": 1,
+              "val": -4.25
+            },
+            {
+              "jersey": "88",
+              "name": "OSHAGHI Maede",
+              "team": "Iran",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 1,
+                "a": 2
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 2
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": -0.5
+            }
+          ],
+          "bench": {
+            "as": 0,
+            "e7": 0,
+            "tr": 0,
+            "st": 0,
+            "2m": 0
+          },
+          "player_total": {
+            "tot": {
+              "g": 39,
+              "a": 54
+            },
+            "areas": {
+              "9m": {
+                "g": 17,
+                "a": 23
+              },
+              "6m": {
+                "g": 2,
+                "a": 3
+              },
+              "Wng": {
+                "g": 1,
+                "a": 3
+              },
+              "7m": {
+                "g": 2,
+                "a": 3
+              },
+              "FB": {
+                "g": 5,
+                "a": 6
+              },
+              "Brk": {
+                "g": 12,
+                "a": 15
+              }
+            },
+            "as": 5,
+            "e7": 0,
+            "tr": 15,
+            "st": 6,
+            "2m": 1
+          },
+          "goalkeepers": [
+            {
+              "jersey": "1",
+              "name": "YARMOHAMMADTOUSKI Elnsaz",
+              "team": "Iran",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "s": 15,
+                "sh": 48
+              },
+              "areas": {
+                "9m": {
+                  "s": 7,
+                  "sh": 15
+                },
+                "6m": {
+                  "s": 1,
+                  "sh": 4
+                },
+                "Wng": {
+                  "s": 5,
+                  "sh": 14
+                },
+                "7m": {
+                  "s": 2,
+                  "sh": 5
+                },
+                "FB": {
+                  "s": 0,
+                  "sh": 4
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 6
+                }
+              },
+              "val": 11.5
+            },
+            {
+              "jersey": "12",
+              "name": "KHALILI BEHFAR Fatemeh",
+              "team": "Iran",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "s": 0,
+                "sh": 3
+              },
+              "areas": {
+                "9m": {
+                  "s": 0,
+                  "sh": 1
+                },
+                "6m": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "Wng": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "7m": {
+                  "s": 0,
+                  "sh": 2
+                },
+                "FB": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 0
+                }
+              },
+              "val": -1.5
+            }
+          ],
+          "gk_total": {
+            "tot": {
+              "s": 15,
+              "sh": 51
+            },
+            "areas": {
+              "9m": {
+                "s": 7,
+                "sh": 16
+              },
+              "6m": {
+                "s": 1,
+                "sh": 4
+              },
+              "Wng": {
+                "s": 5,
+                "sh": 14
+              },
+              "7m": {
+                "s": 2,
+                "sh": 7
+              },
+              "FB": {
+                "s": 0,
+                "sh": 4
+              },
+              "Brk": {
+                "s": 0,
+                "sh": 6
+              }
+            }
+          },
+          "gk_pdf_total": {
+            "tot": {
+              "s": 15,
+              "sh": 51
+            },
+            "areas": {
+              "9m": {
+                "s": 7,
+                "sh": 16
+              },
+              "6m": {
+                "s": 1,
+                "sh": 4
+              },
+              "Wng": {
+                "s": 5,
+                "sh": 14
+              },
+              "7m": {
+                "s": 2,
+                "sh": 7
+              },
+              "FB": {
+                "s": 1,
+                "sh": 4
+              },
+              "Brk": {
+                "s": 0,
+                "sh": 6
+              }
+            }
+          }
+        }
+      },
+      "timeline": {
+        "status": "WARNING",
+        "message": "1. overtime; 2. overtime",
+        "event_count": 76,
+        "final_a": 37,
+        "final_b": 39,
+        "buckets": [
+          {
+            "label": "0-5",
+            "a": 0,
+            "b": 1
+          },
+          {
+            "label": "5-10",
+            "a": 2,
+            "b": 4
+          },
+          {
+            "label": "10-15",
+            "a": 3,
+            "b": 2
+          },
+          {
+            "label": "15-20",
+            "a": 2,
+            "b": 2
+          },
+          {
+            "label": "20-25",
+            "a": 3,
+            "b": 1
+          },
+          {
+            "label": "25-30",
+            "a": 4,
+            "b": 3
+          },
+          {
+            "label": "30-35",
+            "a": 3,
+            "b": 3
+          },
+          {
+            "label": "35-40",
+            "a": 1,
+            "b": 2
+          },
+          {
+            "label": "40-45",
+            "a": 2,
+            "b": 3
+          },
+          {
+            "label": "45-50",
+            "a": 5,
+            "b": 2
+          },
+          {
+            "label": "50-55",
+            "a": 1,
+            "b": 2
+          },
+          {
+            "label": "55-60",
+            "a": 11,
+            "b": 14
+          }
+        ],
+        "unmatched": [
+          "1. overtime",
+          "2. overtime"
+        ]
+      },
+      "validation": {
+        "status": "WARNING",
+        "error_count": 0,
+        "warning_count": 1,
+        "note_count": 5,
+        "checks": [
+          {
+            "id": 1,
+            "name": "Player/GK Sum vs TOTAL",
+            "status": "OK",
+            "details": "All players & GKs match PDF TOTAL (1 PDF source note)",
+            "notes": [
+              "Toma-soft PDF source typo in Iran GK TOTAL FB cell (PDF prints 1/4, individual GKs sum to 0/4). Dashboard uses verified individual GK sum 0/4."
+            ]
+          },
+          {
+            "id": 2,
+            "name": "6-Area Sum vs Tot",
+            "status": "OK",
+            "details": "All 6-area sums verified (1 uncategorized/Empty-Goal shot note(s) in PDF)",
+            "notes": [
+              "Iran #4 MERIKH Fatemeh: Tot 11/16 vs 6-area sum 11/15 (+0/1 uncategorized shot in PDF, e.g. Empty Goal / direct throw)"
+            ]
+          },
+          {
+            "id": 3,
+            "name": "Team TOTAL Goals vs Match Score",
+            "status": "OK",
+            "details": "Kazakhstan 37 == 37, Iran 39 == 39",
+            "notes": []
+          },
+          {
+            "id": 4,
+            "name": "GK Conceded vs Opponent Score",
+            "status": "OK",
+            "details": "Kazakhstan GK 38==39, Iran GK 36==37 (2 empty-net note)",
+            "notes": [
+              "Kazakhstan GK conceded 38 (50-12) vs Iran score 39 (+1 empty-net / non-GK goal(s))",
+              "Iran GK conceded 36 (51-15) vs Kazakhstan score 37 (+1 empty-net / non-GK goal(s))"
+            ]
+          },
+          {
+            "id": 5,
+            "name": "Timeline Final Score vs Match Score",
+            "status": "WARNING",
+            "details": "Timeline 37-39 (buckets 37-39) vs Match 37-39: 1. overtime; 2. overtime",
+            "notes": []
+          }
+        ],
+        "notes": [
+          "Toma-soft PDF source typo in Iran GK TOTAL FB cell (PDF prints 1/4, individual GKs sum to 0/4). Dashboard uses verified individual GK sum 0/4.",
+          "Iran #4 MERIKH Fatemeh: Tot 11/16 vs 6-area sum 11/15 (+0/1 uncategorized shot in PDF, e.g. Empty Goal / direct throw)",
+          "Kazakhstan GK conceded 38 (50-12) vs Iran score 39 (+1 empty-net / non-GK goal(s))",
+          "Iran GK conceded 36 (51-15) vs Kazakhstan score 37 (+1 empty-net / non-GK goal(s))",
+          "Timeline 37-39 (buckets 37-39) vs Match 37-39: 1. overtime; 2. overtime"
         ]
       }
     },
