@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T11:56:48+05:00",
+  "generated_at": "2026-12-04T17:41:48+09:00",
   "tournament_name": "21st Asian Women's Handball Championship (2026)",
   "default_team": "Japan",
   "pdf_source": "26AC_Official-Stats",
   "summary": {
-    "total_pdfs": 29,
-    "parsed_matches": 29,
-    "ok_matches": 28,
+    "total_pdfs": 30,
+    "parsed_matches": 30,
+    "ok_matches": 29,
     "warning_matches": 1,
     "error_matches": 0,
     "teams": [
@@ -54816,6 +54816,1953 @@
           "Iran GK conceded 31 (41-10) vs Japan score 35 (+4 empty-net / non-GK goal(s))",
           "Japan GK conceded 12 (21-9) vs Iran score 15 (+3 empty-net / non-GK goal(s))"
         ]
+      }
+    },
+    {
+      "match_id": "261203_Kzakhstan-Hongkong",
+      "filename": "261203_Kzakhstan-Hongkong.pdf",
+      "file_mtime": 1796280971.809,
+      "meta": {
+        "tournament": "21st Asian Women's Handball Championship (2026)",
+        "round": "Final Round, 7-8. place",
+        "date": "2026-12-03",
+        "date_display": "03.12.2026",
+        "time": "10:00",
+        "attendance": "100",
+        "venue": "Olympic Training Centre (Almaty",
+        "referees": "",
+        "team_a": "Hong Kong - China",
+        "team_b": "Kazakhstan",
+        "score_a": 22,
+        "score_b": 36,
+        "half_score_1": "9 - 19",
+        "half_score_2": "13 - 17",
+        "half1_a": 9,
+        "half1_b": 19,
+        "half2_a": 13,
+        "half2_b": 17
+      },
+      "teams": {
+        "a": {
+          "slot": "a",
+          "team": "Hong Kong - China",
+          "opponent": "Kazakhstan",
+          "coach": "Tsz Yan Ko",
+          "score": 22,
+          "opponent_score": 36,
+          "players": [
+            {
+              "jersey": "1",
+              "name": "CHEUNG Hoi Yan",
+              "team": "Hong Kong - China",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 0,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": -1.0
+            },
+            {
+              "jersey": "3",
+              "name": "LEUNG Wing Yin",
+              "team": "Hong Kong - China",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 2,
+              "2m": 0,
+              "val": 1.25
+            },
+            {
+              "jersey": "5",
+              "name": "WONG Pui Tung",
+              "team": "Hong Kong - China",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 4,
+                "a": 6
+              },
+              "areas": {
+                "9m": {
+                  "g": 3,
+                  "a": 5
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 2,
+              "st": 0,
+              "2m": 0,
+              "val": 0.5
+            },
+            {
+              "jersey": "8",
+              "name": "SZE Yan Yee",
+              "team": "Hong Kong - China",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 0,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 1,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": -0.5
+            },
+            {
+              "jersey": "9",
+              "name": "LAM Cheuk Ki",
+              "team": "Hong Kong - China",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 1,
+                "a": 2
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 1,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": -0.75
+            },
+            {
+              "jersey": "10",
+              "name": "MAO Loi",
+              "team": "Hong Kong - China",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 0,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 1
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": -0.75
+            },
+            {
+              "jersey": "11",
+              "name": "CHEUNG Man Shan",
+              "team": "Hong Kong - China",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 2,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 2,
+                  "a": 2
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 1,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 2.5
+            },
+            {
+              "jersey": "12",
+              "name": "HO Tsz Ching",
+              "team": "Hong Kong - China",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            },
+            {
+              "jersey": "16",
+              "name": "TSANG Yuen Lam",
+              "team": "Hong Kong - China",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 2,
+                "a": 4
+              },
+              "areas": {
+                "9m": {
+                  "g": 2,
+                  "a": 3
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 1,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": 0.5
+            },
+            {
+              "jersey": "18",
+              "name": "CHONG Sze Ki",
+              "team": "Hong Kong - China",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 5,
+                "a": 8
+              },
+              "areas": {
+                "9m": {
+                  "g": 3,
+                  "a": 6
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 2,
+                  "a": 2
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 1,
+              "tr": 1,
+              "st": 1,
+              "2m": 0,
+              "val": 3.5
+            },
+            {
+              "jersey": "20",
+              "name": "WONG Lok Wing",
+              "team": "Hong Kong - China",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 2,
+                "a": 4
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 2
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 1,
+                  "a": 1
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": -0.5
+            },
+            {
+              "jersey": "27",
+              "name": "KONG Yuk Ying",
+              "team": "Hong Kong - China",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 2,
+                "a": 2
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 1,
+                  "a": 1
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 3,
+              "st": 0,
+              "2m": 0,
+              "val": -1.0
+            },
+            {
+              "jersey": "28",
+              "name": "LAM Hiu Tung",
+              "team": "Hong Kong - China",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            },
+            {
+              "jersey": "67",
+              "name": "WONG Yui Ki",
+              "team": "Hong Kong - China",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 4,
+                "a": 4
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 2,
+                  "a": 2
+                },
+                "7m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": 2.5
+            },
+            {
+              "jersey": "69",
+              "name": "SUEN Ho Yi",
+              "team": "Hong Kong - China",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": -4.0
+            },
+            {
+              "jersey": "95",
+              "name": "TSANG Ka Yuk",
+              "team": "Hong Kong - China",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": -5.0
+            }
+          ],
+          "bench": {
+            "as": 0,
+            "e7": 0,
+            "tr": 0,
+            "st": 0,
+            "2m": 0
+          },
+          "player_total": {
+            "tot": {
+              "g": 22,
+              "a": 36
+            },
+            "areas": {
+              "9m": {
+                "g": 12,
+                "a": 21
+              },
+              "6m": {
+                "g": 2,
+                "a": 5
+              },
+              "Wng": {
+                "g": 2,
+                "a": 3
+              },
+              "7m": {
+                "g": 4,
+                "a": 5
+              },
+              "FB": {
+                "g": 0,
+                "a": 0
+              },
+              "Brk": {
+                "g": 2,
+                "a": 2
+              }
+            },
+            "as": 1,
+            "e7": 4,
+            "tr": 11,
+            "st": 4,
+            "2m": 0
+          },
+          "goalkeepers": [
+            {
+              "jersey": "28",
+              "name": "LAM Hiu Tung",
+              "team": "Hong Kong - China",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "s": 2,
+                "sh": 9
+              },
+              "areas": {
+                "9m": {
+                  "s": 1,
+                  "sh": 6
+                },
+                "6m": {
+                  "s": 0,
+                  "sh": 1
+                },
+                "Wng": {
+                  "s": 0,
+                  "sh": 1
+                },
+                "7m": {
+                  "s": 1,
+                  "sh": 1
+                },
+                "FB": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 0
+                }
+              },
+              "val": 0.0
+            },
+            {
+              "jersey": "69",
+              "name": "SUEN Ho Yi",
+              "team": "Hong Kong - China",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "s": 1,
+                "sh": 15
+              },
+              "areas": {
+                "9m": {
+                  "s": 0,
+                  "sh": 5
+                },
+                "6m": {
+                  "s": 1,
+                  "sh": 7
+                },
+                "Wng": {
+                  "s": 0,
+                  "sh": 3
+                },
+                "7m": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "FB": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 0
+                }
+              },
+              "val": -4.0
+            },
+            {
+              "jersey": "95",
+              "name": "TSANG Ka Yuk",
+              "team": "Hong Kong - China",
+              "opponent": "Kazakhstan",
+              "tot": {
+                "s": 2,
+                "sh": 17
+              },
+              "areas": {
+                "9m": {
+                  "s": 2,
+                  "sh": 8
+                },
+                "6m": {
+                  "s": 0,
+                  "sh": 7
+                },
+                "Wng": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "7m": {
+                  "s": 0,
+                  "sh": 1
+                },
+                "FB": {
+                  "s": 0,
+                  "sh": 1
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 0
+                }
+              },
+              "val": -5.0
+            }
+          ],
+          "gk_total": {
+            "tot": {
+              "s": 5,
+              "sh": 41
+            },
+            "areas": {
+              "9m": {
+                "s": 3,
+                "sh": 19
+              },
+              "6m": {
+                "s": 1,
+                "sh": 15
+              },
+              "Wng": {
+                "s": 0,
+                "sh": 4
+              },
+              "7m": {
+                "s": 1,
+                "sh": 2
+              },
+              "FB": {
+                "s": 0,
+                "sh": 1
+              },
+              "Brk": {
+                "s": 0,
+                "sh": 0
+              }
+            }
+          },
+          "gk_pdf_total": {
+            "tot": {
+              "s": 5,
+              "sh": 41
+            },
+            "areas": {
+              "9m": {
+                "s": 3,
+                "sh": 19
+              },
+              "6m": {
+                "s": 1,
+                "sh": 15
+              },
+              "Wng": {
+                "s": 0,
+                "sh": 4
+              },
+              "7m": {
+                "s": 1,
+                "sh": 2
+              },
+              "FB": {
+                "s": 0,
+                "sh": 1
+              },
+              "Brk": {
+                "s": 0,
+                "sh": 0
+              }
+            }
+          }
+        },
+        "b": {
+          "slot": "b",
+          "team": "Kazakhstan",
+          "opponent": "Hong Kong - China",
+          "coach": "Marina Pikalova",
+          "score": 36,
+          "opponent_score": 22,
+          "players": [
+            {
+              "jersey": "1",
+              "name": "ZHAPAROVA Damira",
+              "team": "Kazakhstan",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 1,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.75
+            },
+            {
+              "jersey": "3",
+              "name": "SITNIKOVA Mariya",
+              "team": "Kazakhstan",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 7,
+                "a": 12
+              },
+              "areas": {
+                "9m": {
+                  "g": 2,
+                  "a": 5
+                },
+                "6m": {
+                  "g": 5,
+                  "a": 7
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 2.75
+            },
+            {
+              "jersey": "4",
+              "name": "REJEMETOVA Sevara",
+              "team": "Kazakhstan",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 4,
+                "a": 7
+              },
+              "areas": {
+                "9m": {
+                  "g": 3,
+                  "a": 4
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 2
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 1,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 2.5
+            },
+            {
+              "jersey": "7",
+              "name": "ZHAPAROVA Aida",
+              "team": "Kazakhstan",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 3,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 2,
+                  "a": 2
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 3,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": 4.25
+            },
+            {
+              "jersey": "8",
+              "name": "SABYRZHANKYZY Nazym",
+              "team": "Kazakhstan",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 1,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 1.0
+            },
+            {
+              "jersey": "9",
+              "name": "KHARDINA Veronika",
+              "team": "Kazakhstan",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 0.0
+            },
+            {
+              "jersey": "10",
+              "name": "RADAYEVA Kristina",
+              "team": "Kazakhstan",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 2,
+                "a": 3
+              },
+              "areas": {
+                "9m": {
+                  "g": 2,
+                  "a": 3
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 1.5
+            },
+            {
+              "jersey": "11",
+              "name": "ZVYAGINA Zlata",
+              "team": "Kazakhstan",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 5,
+                "a": 5
+              },
+              "areas": {
+                "9m": {
+                  "g": 3,
+                  "a": 3
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 1,
+                  "a": 1
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 5.0
+            },
+            {
+              "jersey": "12",
+              "name": "AITENOVA Zhannat",
+              "team": "Kazakhstan",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 1,
+              "2m": 0,
+              "val": 6.0
+            },
+            {
+              "jersey": "15",
+              "name": "KHASSAKHANOVA Irina",
+              "team": "Kazakhstan",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 4,
+                "a": 4
+              },
+              "areas": {
+                "9m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 2,
+                  "a": 2
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 1,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 5.0
+            },
+            {
+              "jersey": "22",
+              "name": "MYRZAMSEIITOVA Madina",
+              "team": "Kazakhstan",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 1,
+                "a": 2
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 1,
+              "st": 0,
+              "2m": 0,
+              "val": -0.5
+            },
+            {
+              "jersey": "23",
+              "name": "GALYM Kyzzhibek",
+              "team": "Kazakhstan",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 0,
+                "a": 0
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 1.25
+            },
+            {
+              "jersey": "33",
+              "name": "RAMAZANOVA Akbota",
+              "team": "Kazakhstan",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 0,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 1
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 1,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": -0.75
+            },
+            {
+              "jersey": "55",
+              "name": "STEPANOVA Kristina",
+              "team": "Kazakhstan",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 7,
+                "a": 7
+              },
+              "areas": {
+                "9m": {
+                  "g": 3,
+                  "a": 3
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 3,
+                  "a": 3
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 2,
+              "st": 2,
+              "2m": 0,
+              "val": 7.0
+            },
+            {
+              "jersey": "72",
+              "name": "KUANDYKOVA Zhanerke",
+              "team": "Kazakhstan",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 1,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 1,
+              "e7": 1,
+              "tr": 0,
+              "st": 0,
+              "2m": 0,
+              "val": 3.0
+            },
+            {
+              "jersey": "77",
+              "name": "FRANKOVSKAYA Yana",
+              "team": "Kazakhstan",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "g": 1,
+                "a": 1
+              },
+              "areas": {
+                "9m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "6m": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Wng": {
+                  "g": 0,
+                  "a": 0
+                },
+                "7m": {
+                  "g": 1,
+                  "a": 1
+                },
+                "FB": {
+                  "g": 0,
+                  "a": 0
+                },
+                "Brk": {
+                  "g": 0,
+                  "a": 0
+                }
+              },
+              "as": 0,
+              "e7": 0,
+              "tr": 2,
+              "st": 0,
+              "2m": 0,
+              "val": -2.25
+            }
+          ],
+          "bench": {
+            "as": 0,
+            "e7": 0,
+            "tr": 0,
+            "st": 0,
+            "2m": 0
+          },
+          "player_total": {
+            "tot": {
+              "g": 36,
+              "a": 47
+            },
+            "areas": {
+              "9m": {
+                "g": 16,
+                "a": 22
+              },
+              "6m": {
+                "g": 14,
+                "a": 17
+              },
+              "Wng": {
+                "g": 4,
+                "a": 4
+              },
+              "7m": {
+                "g": 1,
+                "a": 2
+              },
+              "FB": {
+                "g": 1,
+                "a": 2
+              },
+              "Brk": {
+                "g": 0,
+                "a": 0
+              }
+            },
+            "as": 7,
+            "e7": 2,
+            "tr": 6,
+            "st": 3,
+            "2m": 0
+          },
+          "goalkeepers": [
+            {
+              "jersey": "1",
+              "name": "ZHAPAROVA Damira",
+              "team": "Kazakhstan",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "s": 1,
+                "sh": 4
+              },
+              "areas": {
+                "9m": {
+                  "s": 1,
+                  "sh": 2
+                },
+                "6m": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "Wng": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "7m": {
+                  "s": 0,
+                  "sh": 2
+                },
+                "FB": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 0
+                }
+              },
+              "val": 0.75
+            },
+            {
+              "jersey": "12",
+              "name": "AITENOVA Zhannat",
+              "team": "Kazakhstan",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "s": 9,
+                "sh": 26
+              },
+              "areas": {
+                "9m": {
+                  "s": 6,
+                  "sh": 17
+                },
+                "6m": {
+                  "s": 3,
+                  "sh": 5
+                },
+                "Wng": {
+                  "s": 0,
+                  "sh": 2
+                },
+                "7m": {
+                  "s": 0,
+                  "sh": 1
+                },
+                "FB": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 1
+                }
+              },
+              "val": 6.0
+            },
+            {
+              "jersey": "23",
+              "name": "GALYM Kyzzhibek",
+              "team": "Kazakhstan",
+              "opponent": "Hong Kong - China",
+              "tot": {
+                "s": 1,
+                "sh": 3
+              },
+              "areas": {
+                "9m": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "6m": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "Wng": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "7m": {
+                  "s": 1,
+                  "sh": 2
+                },
+                "FB": {
+                  "s": 0,
+                  "sh": 0
+                },
+                "Brk": {
+                  "s": 0,
+                  "sh": 1
+                }
+              },
+              "val": 1.25
+            }
+          ],
+          "gk_total": {
+            "tot": {
+              "s": 11,
+              "sh": 33
+            },
+            "areas": {
+              "9m": {
+                "s": 7,
+                "sh": 19
+              },
+              "6m": {
+                "s": 3,
+                "sh": 5
+              },
+              "Wng": {
+                "s": 0,
+                "sh": 2
+              },
+              "7m": {
+                "s": 1,
+                "sh": 5
+              },
+              "FB": {
+                "s": 0,
+                "sh": 0
+              },
+              "Brk": {
+                "s": 0,
+                "sh": 2
+              }
+            }
+          },
+          "gk_pdf_total": {
+            "tot": {
+              "s": 11,
+              "sh": 33
+            },
+            "areas": {
+              "9m": {
+                "s": 7,
+                "sh": 19
+              },
+              "6m": {
+                "s": 3,
+                "sh": 5
+              },
+              "Wng": {
+                "s": 0,
+                "sh": 2
+              },
+              "7m": {
+                "s": 1,
+                "sh": 5
+              },
+              "FB": {
+                "s": 0,
+                "sh": 0
+              },
+              "Brk": {
+                "s": 0,
+                "sh": 2
+              }
+            }
+          }
+        }
+      },
+      "timeline": {
+        "status": "OK",
+        "message": "Parsed cleanly.",
+        "event_count": 58,
+        "final_a": 22,
+        "final_b": 36,
+        "buckets": [
+          {
+            "label": "0-5",
+            "a": 3,
+            "b": 1
+          },
+          {
+            "label": "5-10",
+            "a": 1,
+            "b": 4
+          },
+          {
+            "label": "10-15",
+            "a": 1,
+            "b": 2
+          },
+          {
+            "label": "15-20",
+            "a": 0,
+            "b": 4
+          },
+          {
+            "label": "20-25",
+            "a": 2,
+            "b": 3
+          },
+          {
+            "label": "25-30",
+            "a": 2,
+            "b": 5
+          },
+          {
+            "label": "30-35",
+            "a": 3,
+            "b": 1
+          },
+          {
+            "label": "35-40",
+            "a": 2,
+            "b": 3
+          },
+          {
+            "label": "40-45",
+            "a": 2,
+            "b": 3
+          },
+          {
+            "label": "45-50",
+            "a": 2,
+            "b": 3
+          },
+          {
+            "label": "50-55",
+            "a": 2,
+            "b": 3
+          },
+          {
+            "label": "55-60",
+            "a": 2,
+            "b": 4
+          }
+        ],
+        "unmatched": []
+      },
+      "validation": {
+        "status": "OK",
+        "error_count": 0,
+        "warning_count": 0,
+        "note_count": 0,
+        "checks": [
+          {
+            "id": 1,
+            "name": "Player/GK Sum vs TOTAL",
+            "status": "OK",
+            "details": "All players & GKs match PDF TOTAL",
+            "notes": []
+          },
+          {
+            "id": 2,
+            "name": "6-Area Sum vs Tot",
+            "status": "OK",
+            "details": "All 6-area sums verified",
+            "notes": []
+          },
+          {
+            "id": 3,
+            "name": "Team TOTAL Goals vs Match Score",
+            "status": "OK",
+            "details": "Hong Kong - China 22 == 22, Kazakhstan 36 == 36",
+            "notes": []
+          },
+          {
+            "id": 4,
+            "name": "GK Conceded vs Opponent Score",
+            "status": "OK",
+            "details": "Hong Kong - China GK 36==36, Kazakhstan GK 22==22",
+            "notes": []
+          },
+          {
+            "id": 5,
+            "name": "Timeline Final Score vs Match Score",
+            "status": "OK",
+            "details": "Timeline 22-36 (58 goals) matches final score",
+            "notes": []
+          }
+        ],
+        "notes": []
       }
     }
   ],
